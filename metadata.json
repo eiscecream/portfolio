@@ -1,0 +1,8 @@
+{
+  "name": "Josiah Portfolio",
+  "description": "A high-end, responsive professional portfolio featuring project showcases, certificates, tech stack, and an integrated Gemini AI assistant for interactive career Q&A.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
